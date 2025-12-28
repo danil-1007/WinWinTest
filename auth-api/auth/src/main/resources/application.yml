@@ -1,0 +1,19 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/winwin
+    username: postgres
+    password: 1102
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+jwt:
+  secret: "THIS_IS_A_VERY_LONG_SECRET_KEY_AT_LEAST_32_BYTES_LONG"
+
+data-api:
+  url: http://localhost:8012
+  internal-token: super-secret
